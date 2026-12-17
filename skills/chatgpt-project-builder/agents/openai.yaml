@@ -1,0 +1,4 @@
+interface:
+  display_name: "ChatGPT 岗位智能体搭建"
+  short_description: "提炼岗位经验，编写指令和知识库，在 ChatGPT 创建项目并实测优化"
+  default_prompt: "用 $chatgpt-project-builder 根据我提供的岗位资料，在 ChatGPT 建一个仅限项目记忆的岗位智能体，配置指令和知识库，测试优化后交付链接与备份。"
